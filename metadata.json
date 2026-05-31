@@ -1,0 +1,6 @@
+{
+  "name": "Omarchy ISO Builder",
+  "description": "Configurador y creador de imágenes ISO personalizadas para Omarchy basándose en tu hardware y controladores específicos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
